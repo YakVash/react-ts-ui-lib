@@ -102,6 +102,8 @@ export type DateProps = {
   removeDefaultStyle?: boolean;
   darkMode?: boolean;
   value?: string;
+  min?: string;
+  max?: string;
   onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
   name?: string;
   id?: string;
@@ -109,7 +111,7 @@ export type DateProps = {
   label?: string;
   required?: boolean;
   error?: boolean;
-  errorMessage?: string;
+  errorMessage?: string;  
 };
 
 // Const array for runtime prop extraction in Documentation
@@ -120,6 +122,8 @@ export const DATE_PROP_NAMES = [
   "removeDefaultStyle",
   "darkMode",
   "value",
+  "min",
+  "max",
   "onChange",
   "name",
   "id",
@@ -138,6 +142,8 @@ const DateInput = ({
   removeDefaultStyle = false,
   darkMode = true,
   value = "",
+  min,
+  max,
   onChange,
   name,
   id,
@@ -168,6 +174,8 @@ const DateInput = ({
         id={id}
         name={name}
         value={value}
+        min={min}
+        max={max}
         onChange={onChange}
         disabled={disabled}
         required={required}

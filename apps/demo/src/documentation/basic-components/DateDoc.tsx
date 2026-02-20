@@ -116,6 +116,36 @@ const DateDoc = () => {
       ],
     },
     {
+      category: "Min / Max Range",
+      itemList: [
+        {
+          label: "Restricted to 2025",
+          components: (
+            <DateComponent
+              label="Only 2025 allowed"
+              value={basicValue}
+              onChange={(e) => setBasicValue(e.target.value)}
+              min="2025-01-01"
+              max="2025-12-31"
+              darkMode={darkMode}
+            />
+          ),
+        },
+        {
+          label: "No Past Dates",
+          components: (
+            <DateComponent
+              label="Future only"
+              value={basicValue}
+              onChange={(e) => setBasicValue(e.target.value)}
+              min={new Date().toISOString().split("T")[0]}
+              darkMode={darkMode}
+            />
+          ),
+        },
+      ],
+    },
+    {
       category: t("date.categories.styling"),
       itemList: [
         {

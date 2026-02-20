@@ -1620,6 +1620,16 @@
         "type": "string",
         "required": "false"
       },
+      "min": {
+        "description": "Minimum selectable date in YYYY-MM-DD format.",
+        "type": "string",
+        "required": "false"
+      },
+      "max": {
+        "description": "Maximum selectable date in YYYY-MM-DD format.",
+        "type": "string",
+        "required": "false"
+      },
       "onChange": {
         "description": "Callback when date changes. Receives the change event.",
         "type": "function",
